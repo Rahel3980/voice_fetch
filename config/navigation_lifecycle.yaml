@@ -1,0 +1,13 @@
+lifecycle_manager_navigation:
+  ros__parameters:
+    autostart: true
+    use_sim_time: true
+    node_names:
+      - controller_server
+      - smoother_server
+      - planner_server
+      - behavior_server
+      - velocity_smoother
+      - collision_monitor
+      - bt_navigator
+      - waypoint_follower
