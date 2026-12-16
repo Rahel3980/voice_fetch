@@ -1,0 +1,78 @@
+<?xml version="1.0"?>
+<sdf version="1.8">
+  <world name="default">
+    <physics type="ode">
+      <real_time_update_rate>1000.0</real_time_update_rate>
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"></plugin>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"></plugin>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"></plugin>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"></plugin>
+
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal><size>20 20</size></plane></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><plane><normal>0 0 1</normal><size>20 20</size></plane></geometry>
+          <material><ambient>0.7 0.7 0.7 1</ambient><diffuse>0.7 0.7 0.7 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="apartment_walls">
+      <static>true</static>
+
+      <!-- outer walls -->
+      <link name="outer_north"><pose>0 3 0.5 0 0 0</pose>
+        <collision name="c"><geometry><box><size>7.1 0.1 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>7.1 0.1 1</size></box></geometry></visual></link>
+      <link name="outer_south"><pose>0 -3 0.5 0 0 0</pose>
+        <collision name="c"><geometry><box><size>7.1 0.1 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>7.1 0.1 1</size></box></geometry></visual></link>
+      <link name="outer_east"><pose>3.5 0 0.5 0 0 0</pose>
+        <collision name="c"><geometry><box><size>0.1 6.1 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 6.1 1</size></box></geometry></visual></link>
+      <link name="outer_west"><pose>-3.5 0 0.5 0 0 0</pose>
+        <collision name="c"><geometry><box><size>0.1 6.1 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 6.1 1</size></box></geometry></visual></link>
+
+      <!-- vertical divider (x=0), doorways at y in [-2,-1] and [1,2] -->
+      <link name="v_south"><pose>0 -2.5 0.5 0 0 0</pose>
+        <collision name="c"><geometry><box><size>0.1 1 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 1 1</size></box></geometry></visual></link>
+      <link name="v_mid"><pose>0 0 0.5 0 0 0</pose>
+        <collision name="c"><geometry><box><size>0.1 2 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 2 1</size></box></geometry></visual></link>
+      <link name="v_north"><pose>0 2.5 0.5 0 0 0</pose>
+        <collision name="c"><geometry><box><size>0.1 1 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 1 1</size></box></geometry></visual></link>
+
+      <!-- horizontal divider (y=0), doorways at x in [-2.25,-1.25] and [1.25,2.25] -->
+      <link name="h_west"><pose>-2.875 0 0.5 0 0 0</pose>
+        <collision name="c"><geometry><box><size>1.25 0.1 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.25 0.1 1</size></box></geometry></visual></link>
+      <link name="h_mid"><pose>0 0 0.5 0 0 0</pose>
+        <collision name="c"><geometry><box><size>2.5 0.1 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>2.5 0.1 1</size></box></geometry></visual></link>
+      <link name="h_east"><pose>2.875 0 0.5 0 0 0</pose>
+        <collision name="c"><geometry><box><size>1.25 0.1 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.25 0.1 1</size></box></geometry></visual></link>
+    </model>
+  </world>
+</sdf>
