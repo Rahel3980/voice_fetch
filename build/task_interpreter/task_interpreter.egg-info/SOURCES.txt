@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+resource/task_interpreter
+task_interpreter/__init__.py
+task_interpreter/py.typed
+task_interpreter/task_interpreter_node.py
+task_interpreter/task_schema.py
+task_interpreter.egg-info/PKG-INFO
+task_interpreter.egg-info/SOURCES.txt
+task_interpreter.egg-info/dependency_links.txt
+task_interpreter.egg-info/entry_points.txt
+task_interpreter.egg-info/requires.txt
+task_interpreter.egg-info/top_level.txt
+task_interpreter.egg-info/zip-safe

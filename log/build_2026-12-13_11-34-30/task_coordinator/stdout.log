@@ -1,0 +1,20 @@
+running develop
+running egg_info
+creating task_coordinator.egg-info
+writing task_coordinator.egg-info/PKG-INFO
+writing dependency_links to task_coordinator.egg-info/dependency_links.txt
+writing entry points to task_coordinator.egg-info/entry_points.txt
+writing requirements to task_coordinator.egg-info/requires.txt
+writing top-level names to task_coordinator.egg-info/top_level.txt
+writing manifest file 'task_coordinator.egg-info/SOURCES.txt'
+reading manifest file 'task_coordinator.egg-info/SOURCES.txt'
+writing manifest file 'task_coordinator.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task-coordinator.egg-link (link to .)
+Installing task_coordinator script to /home/ruth/projects/voice_fetch/install/task_coordinator/lib/task_coordinator
+
+Installed /home/ruth/projects/voice_fetch/build/task_coordinator
+running symlink_data
+creating /home/ruth/projects/voice_fetch/install/task_coordinator/share/ament_index/resource_index/packages
+symbolically linking /home/ruth/projects/voice_fetch/build/task_coordinator/resource/task_coordinator -> /home/ruth/projects/voice_fetch/install/task_coordinator/share/ament_index/resource_index/packages
+symbolically linking /home/ruth/projects/voice_fetch/build/task_coordinator/package.xml -> /home/ruth/projects/voice_fetch/install/task_coordinator/share/task_coordinator

@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing task_interpreter.egg-info/PKG-INFO
+writing dependency_links to task_interpreter.egg-info/dependency_links.txt
+writing entry points to task_interpreter.egg-info/entry_points.txt
+writing requirements to task_interpreter.egg-info/requires.txt
+writing top-level names to task_interpreter.egg-info/top_level.txt
+reading manifest file 'task_interpreter.egg-info/SOURCES.txt'
+writing manifest file 'task_interpreter.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ruth/projects/voice_fetch/install/task_interpreter/lib/python3.14/site-packages/task-interpreter.egg-link (link to .)
+Installing task_interpreter script to /home/ruth/projects/voice_fetch/install/task_interpreter/lib/task_interpreter
+
+Installed /home/ruth/projects/voice_fetch/build/task_interpreter
+running symlink_data

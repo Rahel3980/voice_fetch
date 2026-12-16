@@ -1,0 +1,7 @@
+lifecycle_manager_localization:
+  ros__parameters:
+    autostart: true
+    node_names:
+      - map_server
+      - amcl
+    use_sim_time: true

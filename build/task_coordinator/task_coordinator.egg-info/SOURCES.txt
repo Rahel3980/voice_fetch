@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+resource/task_coordinator
+task_coordinator/__init__.py
+task_coordinator/py.typed
+task_coordinator/task_coordinator_node.py
+task_coordinator.egg-info/PKG-INFO
+task_coordinator.egg-info/SOURCES.txt
+task_coordinator.egg-info/dependency_links.txt
+task_coordinator.egg-info/entry_points.txt
+task_coordinator.egg-info/requires.txt
+task_coordinator.egg-info/top_level.txt
+task_coordinator.egg-info/zip-safe

@@ -1,0 +1,22 @@
+[1.792s] Invoking command in '/home/ruth/projects/voice_fetch/build/task_coordinator': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ruth/projects/voice_fetch/build/task_coordinator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ruth/projects/voice_fetch/build/task_coordinator/build --no-deps symlink_data
+[2.382s] running develop
+[2.698s] running egg_info
+[2.734s] creating task_coordinator.egg-info
+[2.734s] writing task_coordinator.egg-info/PKG-INFO
+[2.735s] writing dependency_links to task_coordinator.egg-info/dependency_links.txt
+[2.736s] writing entry points to task_coordinator.egg-info/entry_points.txt
+[2.736s] writing requirements to task_coordinator.egg-info/requires.txt
+[2.737s] writing top-level names to task_coordinator.egg-info/top_level.txt
+[2.737s] writing manifest file 'task_coordinator.egg-info/SOURCES.txt'
+[2.824s] reading manifest file 'task_coordinator.egg-info/SOURCES.txt'
+[2.826s] writing manifest file 'task_coordinator.egg-info/SOURCES.txt'
+[2.873s] running build_ext
+[2.874s] Creating /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task-coordinator.egg-link (link to .)
+[2.876s] Installing task_coordinator script to /home/ruth/projects/voice_fetch/install/task_coordinator/lib/task_coordinator
+[2.876s] 
+[2.877s] Installed /home/ruth/projects/voice_fetch/build/task_coordinator
+[2.877s] running symlink_data
+[2.877s] creating /home/ruth/projects/voice_fetch/install/task_coordinator/share/ament_index/resource_index/packages
+[2.878s] symbolically linking /home/ruth/projects/voice_fetch/build/task_coordinator/resource/task_coordinator -> /home/ruth/projects/voice_fetch/install/task_coordinator/share/ament_index/resource_index/packages
+[2.878s] symbolically linking /home/ruth/projects/voice_fetch/build/task_coordinator/package.xml -> /home/ruth/projects/voice_fetch/install/task_coordinator/share/task_coordinator
+[2.948s] Invoked command in '/home/ruth/projects/voice_fetch/build/task_coordinator' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ruth/projects/voice_fetch/build/task_coordinator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ruth/projects/voice_fetch/build/task_coordinator/build --no-deps symlink_data
