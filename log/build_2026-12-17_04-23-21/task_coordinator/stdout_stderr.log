@@ -1,0 +1,26 @@
+running egg_info
+writing ../build/task_coordinator/task_coordinator.egg-info/PKG-INFO
+writing dependency_links to ../build/task_coordinator/task_coordinator.egg-info/dependency_links.txt
+writing entry points to ../build/task_coordinator/task_coordinator.egg-info/entry_points.txt
+writing requirements to ../build/task_coordinator/task_coordinator.egg-info/requires.txt
+writing top-level names to ../build/task_coordinator/task_coordinator.egg-info/top_level.txt
+reading manifest file '../build/task_coordinator/task_coordinator.egg-info/SOURCES.txt'
+writing manifest file '../build/task_coordinator/task_coordinator.egg-info/SOURCES.txt'
+running build
+running build_py
+copying task_coordinator/__init__.py -> /home/ruth/projects/voice_fetch/build/task_coordinator/build/lib/task_coordinator
+copying task_coordinator/task_coordinator_node.py -> /home/ruth/projects/voice_fetch/build/task_coordinator/build/lib/task_coordinator
+copying task_coordinator/py.typed -> /home/ruth/projects/voice_fetch/build/task_coordinator/build/lib/task_coordinator
+running install
+running install_lib
+copying /home/ruth/projects/voice_fetch/build/task_coordinator/build/lib/task_coordinator/task_coordinator_node.py -> /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task_coordinator
+byte-compiling /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task_coordinator/task_coordinator_node.py to task_coordinator_node.cpython-314.pyc
+running install_data
+copying resource/task_coordinator -> /home/ruth/projects/voice_fetch/install/task_coordinator/share/ament_index/resource_index/packages
+copying package.xml -> /home/ruth/projects/voice_fetch/install/task_coordinator/share/task_coordinator
+running install_egg_info
+removing '/home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task_coordinator-0.0.0-py3.14.egg-info' (and everything under it)
+Copying ../build/task_coordinator/task_coordinator.egg-info to /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task_coordinator-0.0.0-py3.14.egg-info
+running install_scripts
+Installing task_coordinator script to /home/ruth/projects/voice_fetch/install/task_coordinator/lib/task_coordinator
+writing list of installed files to '/home/ruth/projects/voice_fetch/build/task_coordinator/install.log'

@@ -7,6 +7,12 @@ from std_msgs.msg import String
 import os
 import yaml
 
+import math
+
+from geometry_msgs.msg import PoseStamped
+from nav2_msgs.action import NavigateToPose
+from rclpy.action import ActionClient
+
 
 ALLOWED_OBJECTS = {"cup", "bottle", "book", "box"}
 ALLOWED_LOCATIONS = {
@@ -43,6 +49,9 @@ class TaskCoordinatorNode(Node):
             "/fetch/status",
             10
         )
+        
+        self.nav_client = ActionClient(self, NavigateToPose, "navigate_to_pose")
+        self.current_task = None
 
         self.get_logger().info("Task Coordinator ready.")
 
@@ -72,6 +81,7 @@ class TaskCoordinatorNode(Node):
             self.get_logger().info(f"Source pose: {source_pose}")
 
             self.publish_status("TASK_READY")
+            self.navigate(task["source_location"])
 
         except (ValueError, KeyError, TypeError) as error:
             self.get_logger().error(f"Task rejected: {error}")
@@ -101,6 +111,46 @@ class TaskCoordinatorNode(Node):
             f"{sorted(locations)}"
         )
         return locations
+    
+    def make_pose(self, location):
+        pose = PoseStamped()
+        pose.header.frame_id = "map"
+        pose.header.stamp = self.get_clock().now().to_msg()
+        pose.pose.position.x = float(location["x"])
+        pose.pose.position.y = float(location["y"])
+        yaw = float(location.get("yaw", 0.0))
+        pose.pose.orientation.z = math.sin(yaw / 2.0)
+        pose.pose.orientation.w = math.cos(yaw / 2.0)
+        return pose
+
+    def navigate(self, location_name):
+        if not self.nav_client.wait_for_server(timeout_sec=2.0):
+            self.get_logger().error("Nav2 action server not available")
+            self.publish_status("NAVIGATION_FAILED")
+            return
+
+        goal = NavigateToPose.Goal()
+        goal.pose = self.make_pose(self.locations[location_name])
+
+        self.publish_status(f"NAVIGATING_TO_{location_name.upper()}")
+        future = self.nav_client.send_goal_async(goal)
+        future.add_done_callback(self.goal_response_callback)
+
+    def goal_response_callback(self, future):
+        handle = future.result()
+        if not handle.accepted:
+            self.get_logger().error("Navigation goal rejected")
+            self.publish_status("NAVIGATION_FAILED")
+            return
+        handle.get_result_async().add_done_callback(self.result_callback)
+
+    def result_callback(self, future):
+        status = future.result().status
+        if status == 4:  # GoalStatus.STATUS_SUCCEEDED
+            self.publish_status("ARRIVED_AT_SOURCE")
+        else:
+            self.get_logger().error(f"Navigation ended with status {status}")
+            self.publish_status("NAVIGATION_FAILED")
 
 
 def main(args=None):
