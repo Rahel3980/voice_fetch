@@ -4,6 +4,9 @@ import rclpy
 from rclpy.node import Node
 from std_msgs.msg import String
 
+import os
+import yaml
+
 
 ALLOWED_OBJECTS = {"cup", "bottle", "book", "box"}
 ALLOWED_LOCATIONS = {
@@ -18,6 +21,15 @@ class TaskCoordinatorNode(Node):
 
     def __init__(self):
         super().__init__("task_coordinator")
+        
+        self.declare_parameter(
+            "locations_file",
+            os.path.expanduser("~/projects/voice_fetch/config/locations.yaml"),
+        )
+        
+        self.locations = self.load_locations(
+            self.get_parameter("locations_file").value
+        )
 
         self.task_subscription = self.create_subscription(
             String,
@@ -56,7 +68,8 @@ class TaskCoordinatorNode(Node):
                 f"and deliver to {task['destination']}."
             )
 
-            # Navigation and manipulation will be connected here.
+            source_pose = self.locations[task["source_location"]]
+            self.get_logger().info(f"Source pose: {source_pose}")
 
             self.publish_status("TASK_READY")
 
@@ -78,6 +91,16 @@ class TaskCoordinatorNode(Node):
             raise ValueError("Unsupported destination")
 
         return True
+    
+    def load_locations(self, path):
+        with open(path) as f:
+            data = yaml.safe_load(f)
+        locations = data["locations"]
+        self.get_logger().info(
+            f"Loaded {len(locations)} locations from {path}: "
+            f"{sorted(locations)}"
+        )
+        return locations
 
 
 def main(args=None):

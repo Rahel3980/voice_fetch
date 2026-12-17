@@ -1,0 +1,36 @@
+[6.344s] Invoking command in '/home/ruth/projects/voice_fetch/build/task_coordinator': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ruth/projects/voice_fetch/build/task_coordinator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/ruth/projects/voice_fetch/build/task_coordinator/build
+[8.424s] running develop
+[10.001s] Removing /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task-coordinator.egg-link (link to .)
+[10.263s] Invoked command in '/home/ruth/projects/voice_fetch/build/task_coordinator' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ruth/projects/voice_fetch/build/task_coordinator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/ruth/projects/voice_fetch/build/task_coordinator/build
+[10.271s] Invoking command in '/home/ruth/projects/voice_fetch/task_coordinator': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ruth/projects/voice_fetch/build/task_coordinator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/task_coordinator build --build-base /home/ruth/projects/voice_fetch/build/task_coordinator/build install --record /home/ruth/projects/voice_fetch/build/task_coordinator/install.log --install-scripts $base/lib/task_coordinator --single-version-externally-managed install_data --force
+[12.406s] running egg_info
+[12.572s] writing ../build/task_coordinator/task_coordinator.egg-info/PKG-INFO
+[12.575s] writing dependency_links to ../build/task_coordinator/task_coordinator.egg-info/dependency_links.txt
+[12.576s] writing entry points to ../build/task_coordinator/task_coordinator.egg-info/entry_points.txt
+[12.578s] writing requirements to ../build/task_coordinator/task_coordinator.egg-info/requires.txt
+[12.581s] writing top-level names to ../build/task_coordinator/task_coordinator.egg-info/top_level.txt
+[13.107s] reading manifest file '../build/task_coordinator/task_coordinator.egg-info/SOURCES.txt'
+[13.121s] writing manifest file '../build/task_coordinator/task_coordinator.egg-info/SOURCES.txt'
+[13.122s] running build
+[13.124s] running build_py
+[13.125s] creating /home/ruth/projects/voice_fetch/build/task_coordinator/build/lib/task_coordinator
+[13.126s] copying task_coordinator/__init__.py -> /home/ruth/projects/voice_fetch/build/task_coordinator/build/lib/task_coordinator
+[13.128s] copying task_coordinator/task_coordinator_node.py -> /home/ruth/projects/voice_fetch/build/task_coordinator/build/lib/task_coordinator
+[13.131s] copying task_coordinator/py.typed -> /home/ruth/projects/voice_fetch/build/task_coordinator/build/lib/task_coordinator
+[13.139s] running install
+[13.177s] running install_lib
+[13.471s] creating /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task_coordinator
+[13.473s] copying /home/ruth/projects/voice_fetch/build/task_coordinator/build/lib/task_coordinator/py.typed -> /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task_coordinator
+[13.473s] copying /home/ruth/projects/voice_fetch/build/task_coordinator/build/lib/task_coordinator/__init__.py -> /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task_coordinator
+[13.473s] copying /home/ruth/projects/voice_fetch/build/task_coordinator/build/lib/task_coordinator/task_coordinator_node.py -> /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task_coordinator
+[13.476s] byte-compiling /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task_coordinator/__init__.py to __init__.cpython-314.pyc
+[13.477s] byte-compiling /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task_coordinator/task_coordinator_node.py to task_coordinator_node.cpython-314.pyc
+[13.483s] running install_data
+[13.489s] copying resource/task_coordinator -> /home/ruth/projects/voice_fetch/install/task_coordinator/share/ament_index/resource_index/packages
+[13.490s] copying package.xml -> /home/ruth/projects/voice_fetch/install/task_coordinator/share/task_coordinator
+[13.491s] running install_egg_info
+[13.795s] Copying ../build/task_coordinator/task_coordinator.egg-info to /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task_coordinator-0.0.0-py3.14.egg-info
+[13.809s] running install_scripts
+[14.661s] Installing task_coordinator script to /home/ruth/projects/voice_fetch/install/task_coordinator/lib/task_coordinator
+[14.662s] writing list of installed files to '/home/ruth/projects/voice_fetch/build/task_coordinator/install.log'
+[14.874s] Invoked command in '/home/ruth/projects/voice_fetch/task_coordinator' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ruth/projects/voice_fetch/build/task_coordinator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/task_coordinator build --build-base /home/ruth/projects/voice_fetch/build/task_coordinator/build install --record /home/ruth/projects/voice_fetch/build/task_coordinator/install.log --install-scripts $base/lib/task_coordinator --single-version-externally-managed install_data --force

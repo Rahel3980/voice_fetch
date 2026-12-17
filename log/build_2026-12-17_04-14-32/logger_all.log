@@ -1,0 +1,269 @@
+[-1797470070164246528.000s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'task_coordinator']
+[-1797470070164246528.000s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['task_coordinator'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x774adab4c050>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x774adacaaf90>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x774adacaaf90>>, mixin_verb=('build',))
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[-1797470070164246528.000s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ruth/projects/voice_fetch'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ignore_ament_install'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['colcon_pkg']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'colcon_pkg'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['colcon_meta']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'colcon_meta'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['ros']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ros'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['cmake', 'python']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'cmake'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'python'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['python_setup_py']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'python_setup_py'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'ignore_ament_install'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['colcon_pkg']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'colcon_pkg'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['colcon_meta']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'colcon_meta'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['ros']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'ros'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['cmake', 'python']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'cmake'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'python'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['python_setup_py']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'python_setup_py'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'ignore_ament_install'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['colcon_pkg']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'colcon_pkg'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['colcon_meta']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'colcon_meta'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['ros']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'ros'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['cmake', 'python']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'cmake'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'python'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['python_setup_py']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'python_setup_py'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulation) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulation) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulation) by extension 'ignore_ament_install'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulation) by extensions ['colcon_pkg']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulation) by extension 'colcon_pkg'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulation) by extensions ['colcon_meta']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulation) by extension 'colcon_meta'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulation) by extensions ['ros']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulation) by extension 'ros'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulation) by extensions ['cmake', 'python']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulation) by extension 'cmake'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulation) by extension 'python'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulation) by extensions ['python_setup_py']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(manipulation) by extension 'python_setup_py'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'ignore_ament_install'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['colcon_pkg']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'colcon_pkg'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['colcon_meta']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'colcon_meta'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['ros']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'ros'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['cmake', 'python']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'cmake'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'python'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['python_setup_py']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'python_setup_py'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'ignore_ament_install'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extensions ['colcon_pkg']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'colcon_pkg'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extensions ['colcon_meta']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'colcon_meta'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extensions ['ros']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'ros'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extensions ['cmake', 'python']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'cmake'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'python'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extensions ['python_setup_py']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'python_setup_py'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(object_perception) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(object_perception) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(object_perception) by extension 'ignore_ament_install'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(object_perception) by extensions ['colcon_pkg']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(object_perception) by extension 'colcon_pkg'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(object_perception) by extensions ['colcon_meta']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(object_perception) by extension 'colcon_meta'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(object_perception) by extensions ['ros']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(object_perception) by extension 'ros'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(object_perception) by extensions ['cmake', 'python']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(object_perception) by extension 'cmake'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(object_perception) by extension 'python'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(object_perception) by extensions ['python_setup_py']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(object_perception) by extension 'python_setup_py'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_coordinator) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_coordinator) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_coordinator) by extension 'ignore_ament_install'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_coordinator) by extensions ['colcon_pkg']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_coordinator) by extension 'colcon_pkg'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_coordinator) by extensions ['colcon_meta']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_coordinator) by extension 'colcon_meta'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_coordinator) by extensions ['ros']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_coordinator) by extension 'ros'
+[-1797470070164246528.000s] DEBUG:colcon.colcon_core.package_identification:Found ROS schema reference in package manifest in 'task_coordinator'
+[-1797470070164246528.000s] WARNING:colcon.colcon_core.package_identification:Failed to parse ROS package manifest in 'task_coordinator': Error(s) in package 'task_coordinator/package.xml':
+Error(s):
+- The generic dependency on 'rclpy' is redundant with: build_depend, build_export_depend, exec_depend
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_coordinator) by extensions ['cmake', 'python']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_coordinator) by extension 'cmake'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_coordinator) by extension 'python'
+[-1797470070164246528.000s] DEBUG:colcon.colcon_core.package_identification:Python package in 'task_coordinator' passes arguments to the setup() function which requires a different identification extension than 'python'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_coordinator) by extensions ['python_setup_py']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_coordinator) by extension 'python_setup_py'
+[-1797470070164246528.000s] DEBUG:colcon.colcon_core.package_identification:Package 'task_coordinator' with type 'python' and name 'task_coordinator'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_interpreter) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_interpreter) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_interpreter) by extension 'ignore_ament_install'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_interpreter) by extensions ['colcon_pkg']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_interpreter) by extension 'colcon_pkg'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_interpreter) by extensions ['colcon_meta']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_interpreter) by extension 'colcon_meta'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_interpreter) by extensions ['ros']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(task_interpreter) by extension 'ros'
+[-1797470070164246528.000s] DEBUG:colcon.colcon_core.package_identification:Package 'task_interpreter' with type 'ros.ament_python' and name 'task_interpreter'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(tests) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(tests) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(tests) by extension 'ignore_ament_install'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(tests) by extensions ['colcon_pkg']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(tests) by extension 'colcon_pkg'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(tests) by extensions ['colcon_meta']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(tests) by extension 'colcon_meta'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(tests) by extensions ['ros']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(tests) by extension 'ros'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(tests) by extensions ['cmake', 'python']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(tests) by extension 'cmake'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(tests) by extension 'python'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(tests) by extensions ['python_setup_py']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(tests) by extension 'python_setup_py'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(voice_interface) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(voice_interface) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(voice_interface) by extension 'ignore_ament_install'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(voice_interface) by extensions ['colcon_pkg']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(voice_interface) by extension 'colcon_pkg'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(voice_interface) by extensions ['colcon_meta']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(voice_interface) by extension 'colcon_meta'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(voice_interface) by extensions ['ros']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(voice_interface) by extension 'ros'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(voice_interface) by extensions ['cmake', 'python']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(voice_interface) by extension 'cmake'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(voice_interface) by extension 'python'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(voice_interface) by extensions ['python_setup_py']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(voice_interface) by extension 'python_setup_py'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extensions ['ignore', 'ignore_ament_install']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'ignore'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'ignore_ament_install'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extensions ['colcon_pkg']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'colcon_pkg'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extensions ['colcon_meta']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'colcon_meta'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extensions ['ros']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'ros'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extensions ['cmake', 'python']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'cmake'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'python'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extensions ['python_setup_py']
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'python_setup_py'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[-1797470070164246528.000s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'task_interpreter' in 'task_interpreter'
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[-1797470070164246528.000s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/ruth/projects/robotics_ws/install
+[-1797470070164246528.000s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/ruth/projects/voice_fetch/install
+[-1797470070164246528.000s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 398 installed packages in /opt/ros/lyrical
+[-1797470070164246528.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[-1797470070164246528.000s] Level 5:colcon.colcon_core.verb:set package 'task_coordinator' build argument 'cmake_args' from command line to 'None'
+[-1797470070164246528.000s] Level 5:colcon.colcon_core.verb:set package 'task_coordinator' build argument 'cmake_target' from command line to 'None'
+[-1797470070164246528.000s] Level 5:colcon.colcon_core.verb:set package 'task_coordinator' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[-1797470070164246528.000s] Level 5:colcon.colcon_core.verb:set package 'task_coordinator' build argument 'cmake_clean_cache' from command line to 'False'
+[-1797470070164246528.000s] Level 5:colcon.colcon_core.verb:set package 'task_coordinator' build argument 'cmake_clean_first' from command line to 'False'
+[-1797470070164246528.000s] Level 5:colcon.colcon_core.verb:set package 'task_coordinator' build argument 'cmake_force_configure' from command line to 'False'
+[-1797470070164246528.000s] Level 5:colcon.colcon_core.verb:set package 'task_coordinator' build argument 'ament_cmake_args' from command line to 'None'
+[-1797470070164246528.000s] Level 5:colcon.colcon_core.verb:set package 'task_coordinator' build argument 'catkin_cmake_args' from command line to 'None'
+[-1797470070164246528.000s] Level 5:colcon.colcon_core.verb:set package 'task_coordinator' build argument 'catkin_skip_building_tests' from command line to 'False'
+[-1797470070164246528.000s] DEBUG:colcon.colcon_core.verb:Building package 'task_coordinator' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ruth/projects/voice_fetch/build/task_coordinator', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ruth/projects/voice_fetch/install/task_coordinator', 'merge_install': False, 'path': '/home/ruth/projects/voice_fetch/task_coordinator', 'symlink_install': False, 'test_result_base': None}
+[-1797470070164246528.000s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[-1797470070164246528.000s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[-1797470070164246528.000s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ruth/projects/voice_fetch/task_coordinator'
+[-1797470070164246528.000s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[-1797470070164246528.000s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[-1797470070164246528.000s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[-1797470070164246272.000s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: bdist_egg, build_ext, install_lib, extract_messages, build, alias, clean, install_data, bdist_dumb, sdist, install_egg_info, easy_install, install_scripts, rotate, build_clib, egg_info, install_headers, update_catalog, install, init_catalog, dist_info, bdist_rpm, saveopts, develop, bdist, symlink_data, bdist_wheel, editable_wheel, compile_catalog, build_scripts, setopt, build_py, check
+[-1797470070164246272.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ruth/projects/voice_fetch/task_coordinator': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ruth/projects/voice_fetch/build/task_coordinator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/task_coordinator build --build-base /home/ruth/projects/voice_fetch/build/task_coordinator/build install --record /home/ruth/projects/voice_fetch/build/task_coordinator/install.log --install-scripts $base/lib/task_coordinator --single-version-externally-managed install_data
+[-1797470070164246272.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ruth/projects/voice_fetch/task_coordinator' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ruth/projects/voice_fetch/build/task_coordinator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/task_coordinator build --build-base /home/ruth/projects/voice_fetch/build/task_coordinator/build install --record /home/ruth/projects/voice_fetch/build/task_coordinator/install.log --install-scripts $base/lib/task_coordinator --single-version-externally-managed install_data
+[-1797470070164246272.000s] Level 1:colcon.colcon_core.environment:checking '/home/ruth/projects/voice_fetch/install/task_coordinator' for CMake module files
+[-1797470070164246272.000s] Level 1:colcon.colcon_core.environment:checking '/home/ruth/projects/voice_fetch/install/task_coordinator' for CMake config files
+[-1797470070164246272.000s] Level 1:colcon.colcon_core.environment:checking '/home/ruth/projects/voice_fetch/install/task_coordinator/lib'
+[-1797470070164246272.000s] Level 1:colcon.colcon_core.environment:checking '/home/ruth/projects/voice_fetch/install/task_coordinator/bin'
+[-1797470070164246272.000s] Level 1:colcon.colcon_core.environment:checking '/home/ruth/projects/voice_fetch/install/task_coordinator/lib/pkgconfig/task_coordinator.pc'
+[-1797470070164246272.000s] Level 1:colcon.colcon_core.environment:checking '/home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages'
+[-1797470070164246272.000s] Level 1:colcon.colcon_core.shell:create_environment_hook('task_coordinator', 'pythonpath')
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ruth/projects/voice_fetch/install/task_coordinator/share/task_coordinator/hook/pythonpath.ps1'
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ruth/projects/voice_fetch/install/task_coordinator/share/task_coordinator/hook/pythonpath.dsv'
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ruth/projects/voice_fetch/install/task_coordinator/share/task_coordinator/hook/pythonpath.sh'
+[-1797470070164246272.000s] Level 1:colcon.colcon_core.environment:checking '/home/ruth/projects/voice_fetch/install/task_coordinator/bin'
+[-1797470070164246272.000s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(task_coordinator)
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/ruth/projects/voice_fetch/install/task_coordinator/share/task_coordinator/package.ps1'
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ruth/projects/voice_fetch/install/task_coordinator/share/task_coordinator/package.dsv'
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/ruth/projects/voice_fetch/install/task_coordinator/share/task_coordinator/package.sh'
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/ruth/projects/voice_fetch/install/task_coordinator/share/task_coordinator/package.bash'
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/ruth/projects/voice_fetch/install/task_coordinator/share/task_coordinator/package.zsh'
+[-1797470070164246272.000s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ruth/projects/voice_fetch/install/task_coordinator/share/colcon-core/packages/task_coordinator)
+[-1797470070164246272.000s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[-1797470070164246272.000s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[-1797470070164246272.000s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[-1797470070164246272.000s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[-1797470070164246272.000s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[-1797470070164246272.000s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[-1797470070164246272.000s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[-1797470070164246272.000s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ruth/projects/voice_fetch/install/local_setup.ps1'
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ruth/projects/voice_fetch/install/_local_setup_util_ps1.py'
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ruth/projects/voice_fetch/install/setup.ps1'
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ruth/projects/voice_fetch/install/local_setup.sh'
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ruth/projects/voice_fetch/install/_local_setup_util_sh.py'
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ruth/projects/voice_fetch/install/setup.sh'
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ruth/projects/voice_fetch/install/local_setup.bash'
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ruth/projects/voice_fetch/install/setup.bash'
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ruth/projects/voice_fetch/install/local_setup.zsh'
+[-1797470070164246272.000s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ruth/projects/voice_fetch/install/setup.zsh'

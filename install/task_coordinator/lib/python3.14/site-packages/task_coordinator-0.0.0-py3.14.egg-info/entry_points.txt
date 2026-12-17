@@ -1,0 +1,2 @@
+[console_scripts]
+task_coordinator = task_coordinator.task_coordinator_node:main

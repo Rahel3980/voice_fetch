@@ -1,1 +1,0 @@
-/home/ruth/projects/voice_fetch/task_coordinator/setup.py

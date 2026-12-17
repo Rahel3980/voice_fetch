@@ -1,0 +1,117 @@
+[0.000000] (-) TimerEvent: {}
+[0.000439] (-) JobUnselected: {'identifier': 'task_interpreter'}
+[0.000559] (task_coordinator) JobQueued: {'identifier': 'task_coordinator', 'dependencies': OrderedDict()}
+[0.002575] (task_coordinator) JobStarted: {'identifier': 'task_coordinator'}
+[0.098379] (-) TimerEvent: {}
+[0.202147] (-) TimerEvent: {}
+[0.305206] (-) TimerEvent: {}
+[0.406389] (-) TimerEvent: {}
+[0.508897] (-) TimerEvent: {}
+[0.609658] (-) TimerEvent: {}
+[0.713138] (-) TimerEvent: {}
+[0.815185] (-) TimerEvent: {}
+[0.915656] (-) TimerEvent: {}
+[1.016178] (-) TimerEvent: {}
+[1.116943] (-) TimerEvent: {}
+[1.217661] (-) TimerEvent: {}
+[1.318387] (-) TimerEvent: {}
+[1.419400] (-) TimerEvent: {}
+[1.522548] (-) TimerEvent: {}
+[1.624930] (-) TimerEvent: {}
+[1.728752] (-) TimerEvent: {}
+[1.829755] (-) TimerEvent: {}
+[1.930982] (-) TimerEvent: {}
+[2.033614] (-) TimerEvent: {}
+[2.134150] (-) TimerEvent: {}
+[2.234750] (-) TimerEvent: {}
+[2.335353] (-) TimerEvent: {}
+[2.438459] (-) TimerEvent: {}
+[2.540479] (-) TimerEvent: {}
+[2.641023] (-) TimerEvent: {}
+[2.741485] (-) TimerEvent: {}
+[2.844155] (-) TimerEvent: {}
+[2.953382] (-) TimerEvent: {}
+[3.054178] (-) TimerEvent: {}
+[3.155673] (-) TimerEvent: {}
+[3.256914] (-) TimerEvent: {}
+[3.357386] (-) TimerEvent: {}
+[3.458126] (-) TimerEvent: {}
+[3.560442] (-) TimerEvent: {}
+[3.662527] (-) TimerEvent: {}
+[3.765581] (-) TimerEvent: {}
+[3.866241] (-) TimerEvent: {}
+[3.969641] (-) TimerEvent: {}
+[4.076406] (-) TimerEvent: {}
+[4.178747] (-) TimerEvent: {}
+[4.282803] (-) TimerEvent: {}
+[4.385739] (-) TimerEvent: {}
+[4.486503] (-) TimerEvent: {}
+[4.590613] (-) TimerEvent: {}
+[4.619659] (task_coordinator) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/task_coordinator', 'build', '--build-base', '/home/ruth/projects/voice_fetch/build/task_coordinator/build', 'install', '--record', '/home/ruth/projects/voice_fetch/build/task_coordinator/install.log', '--install-scripts', '$base/lib/task_coordinator', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/ruth/projects/voice_fetch/task_coordinator', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/lyrical/share:/opt/ros/lyrical/share/', 'USER': 'ruth', 'GZ_CONFIG_PATH': '/opt/ros/lyrical/opt/gz_sim_vendor/share/gz:/opt/ros/lyrical/opt/gz_gui_vendor/share/gz:/opt/ros/lyrical/opt/gz_transport_vendor/share/gz:/opt/ros/lyrical/opt/sdformat_vendor/share/gz:/opt/ros/lyrical/opt/gz_rendering_vendor/share/gz:/opt/ros/lyrical/opt/gz_plugin_vendor/share/gz:/opt/ros/lyrical/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/lyrical/opt/gz_msgs_vendor/share/gz:/opt/ros/lyrical/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/opt/gz_sim_vendor/lib:/opt/ros/lyrical/opt/gz_sensors_vendor/lib:/opt/ros/lyrical/opt/gz_gui_vendor/lib:/opt/ros/lyrical/opt/gz_transport_vendor/lib:/opt/ros/lyrical/opt/zenoh_cpp_vendor/lib:/opt/ros/lyrical/opt/gz_physics_vendor/lib:/opt/ros/lyrical/opt/sdformat_vendor/lib:/opt/ros/lyrical/opt/gz_rendering_vendor/lib:/opt/ros/lyrical/opt/gz_plugin_vendor/lib:/opt/ros/lyrical/opt/gz_fuel_tools_vendor/lib:/opt/ros/lyrical/opt/gz_msgs_vendor/lib:/opt/ros/lyrical/opt/gz_common_vendor/lib:/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_tools_vendor/lib:/opt/ros/lyrical/opt/gz_ogre_next_vendor/lib:/opt/ros/lyrical/opt/gz_dartsim_vendor/lib:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/ruth', 'OLDPWD': '/home/ruth/projects/voice_fetch', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'FNM_ARCH': 'x64', 'MANAGERPID': '3396', 'SYSTEMD_EXEC_PID': '3963', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '54481', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ruth/projects/robotics_ws/install:/home/ruth/projects/voice_fetch/install', 'FNM_VERSION_FILE_STRATEGY': 'local', 'ROS_DISTRO': 'lyrical', 'FNM_LOGLEVEL': 'info', 'LOGNAME': 'ruth', 'FNM_NODE_DIST_MIRROR': 'https://nodejs.org/dist', 'MANAGERPIDFDID': '16796', 'JOURNAL_STREAM': '10:30527', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ruth', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/opt/ros/lyrical/opt/gz_msgs_vendor/bin:/opt/ros/lyrical/opt/gz_tools_vendor/bin:/opt/ros/lyrical/opt/gz_ogre_next_vendor/bin:/opt/ros/lyrical/bin:/run/user/1000/fnm_multishells/65207_1797467815940/bin:/home/ruth/.local/share/fnm:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': '0c446126c8174684995c1a08b4a8a488', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': '89c800b876ba6e8addb7abcd6ae99586', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.QA5W03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'FNM_DIR': '/home/ruth/.local/share/fnm', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'AMENT_PREFIX_PATH': '/home/ruth/projects/robotics_ws/install/turtlebot3_sim:/home/ruth/projects/voice_fetch/install/task_interpreter:/home/ruth/projects/voice_fetch/install/task_coordinator:/opt/ros/lyrical', 'FNM_RESOLVE_ENGINES': 'true', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ruth/projects/voice_fetch/build/task_coordinator', 'LC_ALL': 'en_US.UTF-8', 'FNM_MULTISHELL_PATH': '/run/user/1000/fnm_multishells/65207_1797467815940', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/home/ruth/projects/voice_fetch/build/task_coordinator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages:/home/ruth/projects/voice_fetch/build/task_interpreter:/home/ruth/projects/voice_fetch/install/task_interpreter/lib/python3.14/site-packages:/home/ruth/projects/voice_fetch/build/task_coordinator:/home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_sim_vendor/lib/python:/opt/ros/lyrical/opt/gz_transport_vendor/lib/python:/opt/ros/lyrical/opt/sdformat_vendor/lib/python:/opt/ros/lyrical/opt/gz_msgs_vendor/lib/python:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'FNM_COREPACK_ENABLED': 'false', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/home/ruth/projects/robotics_ws/install/turtlebot3_sim:/opt/ros/lyrical/opt/gz_sim_vendor:/opt/ros/lyrical/opt/gz_sensors_vendor:/opt/ros/lyrical/opt/gz_gui_vendor:/opt/ros/lyrical/opt/gz_transport_vendor:/opt/ros/lyrical/opt/gz_physics_vendor:/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_rendering_vendor:/opt/ros/lyrical/opt/gz_plugin_vendor:/opt/ros/lyrical/opt/gz_fuel_tools_vendor:/opt/ros/lyrical/opt/gz_msgs_vendor:/opt/ros/lyrical/opt/gz_common_vendor:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/opt/ros/lyrical/opt/gz_ogre_next_vendor:/opt/ros/lyrical/opt/gz_dartsim_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor'}), 'shell': False}
+[4.695188] (-) TimerEvent: {}
+[4.798450] (-) TimerEvent: {}
+[4.899829] (-) TimerEvent: {}
+[5.001343] (-) TimerEvent: {}
+[5.104306] (-) TimerEvent: {}
+[5.205479] (-) TimerEvent: {}
+[5.309296] (-) TimerEvent: {}
+[5.409780] (-) TimerEvent: {}
+[5.513647] (-) TimerEvent: {}
+[5.616363] (-) TimerEvent: {}
+[5.716817] (-) TimerEvent: {}
+[5.817334] (-) TimerEvent: {}
+[5.919002] (-) TimerEvent: {}
+[6.022805] (-) TimerEvent: {}
+[6.124256] (-) TimerEvent: {}
+[6.225156] (-) TimerEvent: {}
+[6.327574] (-) TimerEvent: {}
+[6.436436] (-) TimerEvent: {}
+[6.531250] (task_coordinator) StdoutLine: {'line': b'running egg_info\n'}
+[6.538132] (-) TimerEvent: {}
+[6.643161] (-) TimerEvent: {}
+[6.696797] (task_coordinator) StdoutLine: {'line': b'writing ../build/task_coordinator/task_coordinator.egg-info/PKG-INFO\n'}
+[6.698237] (task_coordinator) StdoutLine: {'line': b'writing dependency_links to ../build/task_coordinator/task_coordinator.egg-info/dependency_links.txt\n'}
+[6.699268] (task_coordinator) StdoutLine: {'line': b'writing entry points to ../build/task_coordinator/task_coordinator.egg-info/entry_points.txt\n'}
+[6.700380] (task_coordinator) StdoutLine: {'line': b'writing requirements to ../build/task_coordinator/task_coordinator.egg-info/requires.txt\n'}
+[6.701311] (task_coordinator) StdoutLine: {'line': b'writing top-level names to ../build/task_coordinator/task_coordinator.egg-info/top_level.txt\n'}
+[6.743680] (-) TimerEvent: {}
+[6.847520] (-) TimerEvent: {}
+[6.949210] (-) TimerEvent: {}
+[7.043134] (task_coordinator) StdoutLine: {'line': b"reading manifest file '../build/task_coordinator/task_coordinator.egg-info/SOURCES.txt'\n"}
+[7.051353] (-) TimerEvent: {}
+[7.052325] (task_coordinator) StdoutLine: {'line': b"writing manifest file '../build/task_coordinator/task_coordinator.egg-info/SOURCES.txt'\n"}
+[7.052953] (task_coordinator) StdoutLine: {'line': b'running build\n'}
+[7.057664] (task_coordinator) StdoutLine: {'line': b'running build_py\n'}
+[7.057934] (task_coordinator) StdoutLine: {'line': b'copying task_coordinator/__init__.py -> /home/ruth/projects/voice_fetch/build/task_coordinator/build/lib/task_coordinator\n'}
+[7.058204] (task_coordinator) StdoutLine: {'line': b'copying task_coordinator/task_coordinator_node.py -> /home/ruth/projects/voice_fetch/build/task_coordinator/build/lib/task_coordinator\n'}
+[7.058396] (task_coordinator) StdoutLine: {'line': b'copying task_coordinator/py.typed -> /home/ruth/projects/voice_fetch/build/task_coordinator/build/lib/task_coordinator\n'}
+[7.058575] (task_coordinator) StdoutLine: {'line': b'running install\n'}
+[7.083745] (task_coordinator) StdoutLine: {'line': b'running install_lib\n'}
+[7.151541] (-) TimerEvent: {}
+[7.254182] (-) TimerEvent: {}
+[7.276663] (task_coordinator) StdoutLine: {'line': b'copying /home/ruth/projects/voice_fetch/build/task_coordinator/build/lib/task_coordinator/task_coordinator_node.py -> /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task_coordinator\n'}
+[7.279348] (task_coordinator) StdoutLine: {'line': b'byte-compiling /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task_coordinator/task_coordinator_node.py to task_coordinator_node.cpython-314.pyc\n'}
+[7.283004] (task_coordinator) StdoutLine: {'line': b'running install_data\n'}
+[7.285364] (task_coordinator) StdoutLine: {'line': b'copying resource/task_coordinator -> /home/ruth/projects/voice_fetch/install/task_coordinator/share/ament_index/resource_index/packages\n'}
+[7.288802] (task_coordinator) StdoutLine: {'line': b'copying package.xml -> /home/ruth/projects/voice_fetch/install/task_coordinator/share/task_coordinator\n'}
+[7.301816] (task_coordinator) StdoutLine: {'line': b'running install_egg_info\n'}
+[7.359254] (-) TimerEvent: {}
+[7.452223] (task_coordinator) StdoutLine: {'line': b"removing '/home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task_coordinator-0.0.0-py3.14.egg-info' (and everything under it)\n"}
+[7.452950] (task_coordinator) StdoutLine: {'line': b'Copying ../build/task_coordinator/task_coordinator.egg-info to /home/ruth/projects/voice_fetch/install/task_coordinator/lib/python3.14/site-packages/task_coordinator-0.0.0-py3.14.egg-info\n'}
+[7.460591] (task_coordinator) StdoutLine: {'line': b'running install_scripts\n'}
+[7.462791] (-) TimerEvent: {}
+[7.564416] (-) TimerEvent: {}
+[7.666149] (-) TimerEvent: {}
+[7.767589] (-) TimerEvent: {}
+[7.869626] (-) TimerEvent: {}
+[7.975387] (-) TimerEvent: {}
+[8.077902] (-) TimerEvent: {}
+[8.180773] (-) TimerEvent: {}
+[8.218320] (task_coordinator) StdoutLine: {'line': b'Installing task_coordinator script to /home/ruth/projects/voice_fetch/install/task_coordinator/lib/task_coordinator\n'}
+[8.219345] (task_coordinator) StdoutLine: {'line': b"writing list of installed files to '/home/ruth/projects/voice_fetch/build/task_coordinator/install.log'\n"}
+[8.281339] (-) TimerEvent: {}
+[8.384987] (-) TimerEvent: {}
+[8.460221] (task_coordinator) CommandEnded: {'returncode': 0}
+[8.485293] (-) TimerEvent: {}
+[8.557221] (task_coordinator) JobEnded: {'identifier': 'task_coordinator', 'rc': 0}
+[8.564053] (-) EventReactorShutdown: {}
