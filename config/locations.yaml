@@ -1,0 +1,9 @@
+# Semantic locations in the "map" frame (apartment_map)
+# x, y in metres; yaw in radians
+frame_id: map
+locations:
+  living_room: {x: -0.23, y: 0.33, yaw: 0.0}
+  dining_room: {x: 2.79,  y: 0.32, yaw: 0.0}
+  kitchen:     {x: -0.24, y: 3.33, yaw: 0.0}
+  bedroom:     {x: 2.82,  y: 3.32, yaw: 0.0}
+  user:        {x: -1.00, y: 0.14, yaw: 0.0}
