@@ -22,6 +22,9 @@ ALLOWED_LOCATIONS = {
     "dining_room"
 }
 
+# Seconds the simulated pickup takes (placeholder until an arm is added).
+PICKUP_SECONDS = 5.0
+
 
 class TaskCoordinatorNode(Node):
 
@@ -52,6 +55,9 @@ class TaskCoordinatorNode(Node):
         
         self.nav_client = ActionClient(self, NavigateToPose, "navigate_to_pose")
         self.current_task = None
+        # None = idle, otherwise "source", "pickup" or "user"
+        self.stage = None
+        self.pickup_timer = None
 
         self.get_logger().info("Task Coordinator ready.")
 
@@ -64,6 +70,11 @@ class TaskCoordinatorNode(Node):
 
     def handle_task(self, message):
         self.get_logger().info(f"Received task: {message.data}")
+
+        if self.stage is not None:
+            self.get_logger().warning("Busy with another task, ignoring this one.")
+            self.publish_status("TASK_REJECTED_BUSY")
+            return
 
         try:
             task = json.loads(message.data)
@@ -81,6 +92,8 @@ class TaskCoordinatorNode(Node):
             self.get_logger().info(f"Source pose: {source_pose}")
 
             self.publish_status("TASK_READY")
+            self.current_task = task
+            self.stage = "source"
             self.navigate(task["source_location"])
 
         except (ValueError, KeyError, TypeError) as error:
@@ -127,6 +140,7 @@ class TaskCoordinatorNode(Node):
         if not self.nav_client.wait_for_server(timeout_sec=2.0):
             self.get_logger().error("Nav2 action server not available")
             self.publish_status("NAVIGATION_FAILED")
+            self.reset_task()
             return
 
         goal = NavigateToPose.Goal()
@@ -141,16 +155,45 @@ class TaskCoordinatorNode(Node):
         if not handle.accepted:
             self.get_logger().error("Navigation goal rejected")
             self.publish_status("NAVIGATION_FAILED")
+            self.reset_task()
             return
         handle.get_result_async().add_done_callback(self.result_callback)
 
     def result_callback(self, future):
         status = future.result().status
-        if status == 4:  # GoalStatus.STATUS_SUCCEEDED
-            self.publish_status("ARRIVED_AT_SOURCE")
-        else:
+        if status != 4:  # 4 = GoalStatus.STATUS_SUCCEEDED
             self.get_logger().error(f"Navigation ended with status {status}")
             self.publish_status("NAVIGATION_FAILED")
+            self.reset_task()
+            return
+
+        if self.stage == "source":
+            self.publish_status("ARRIVED_AT_SOURCE")
+            self.start_pickup()
+        elif self.stage == "user":
+            self.publish_status("ARRIVED_AT_USER")
+            self.publish_status("DELIVERED")
+            self.reset_task()
+
+    def start_pickup(self):
+        # Simulated pickup: there is no arm yet. Replace this with the
+        # real grasp (camera + MoveIt) when the manipulator is added.
+        self.stage = "pickup"
+        self.publish_status("PICKING_UP_OBJECT")
+        self.pickup_timer = self.create_timer(PICKUP_SECONDS, self.finish_pickup)
+
+    def finish_pickup(self):
+        self.pickup_timer.cancel()
+        self.destroy_timer(self.pickup_timer)
+        self.pickup_timer = None
+
+        self.publish_status("OBJECT_PICKED_UP")
+        self.stage = "user"
+        self.navigate("user")
+
+    def reset_task(self):
+        self.stage = None
+        self.current_task = None
 
 
 def main(args=None):
