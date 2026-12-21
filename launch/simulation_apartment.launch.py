@@ -18,7 +18,7 @@ from launch_ros.actions import Node
 
 def generate_launch_description():
     pkg_share = get_package_share_directory("turtlebot3_sim")
-    world = os.path.expanduser("~/projects/voice_fetch/worlds/apartment.world")
+    world = os.path.expanduser("~/voice_fetch_ws/src/voice_fetch/worlds/apartment.world")
     with open(os.path.join(pkg_share, "urdf", "turtlebot3_burger.urdf")) as f:
         robot_description = f.read()
 

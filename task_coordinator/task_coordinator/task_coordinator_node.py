@@ -30,12 +30,12 @@ class TaskCoordinatorNode(Node):
 
     def __init__(self):
         super().__init__("task_coordinator")
-        
+
         self.declare_parameter(
             "locations_file",
-            os.path.expanduser("~/projects/voice_fetch/config/locations.yaml"),
+            os.path.expanduser("~/voice_fetch_ws/src/voice_fetch/config/locations.yaml"),
         )
-        
+
         self.locations = self.load_locations(
             self.get_parameter("locations_file").value
         )
@@ -52,7 +52,7 @@ class TaskCoordinatorNode(Node):
             "/fetch/status",
             10
         )
-        
+
         self.nav_client = ActionClient(self, NavigateToPose, "navigate_to_pose")
         self.current_task = None
         # None = idle, otherwise "source", "pickup" or "user"
@@ -114,7 +114,7 @@ class TaskCoordinatorNode(Node):
             raise ValueError("Unsupported destination")
 
         return True
-    
+
     def load_locations(self, path):
         with open(path) as f:
             data = yaml.safe_load(f)
@@ -124,7 +124,7 @@ class TaskCoordinatorNode(Node):
             f"{sorted(locations)}"
         )
         return locations
-    
+
     def make_pose(self, location):
         pose = PoseStamped()
         pose.header.frame_id = "map"
